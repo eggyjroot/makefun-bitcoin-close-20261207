@@ -4,25 +4,25 @@
 Writes one exact BTC/USDT daily-close call plus one sentence of
 concrete reasoning to /output/entry.txt (gate: 1-240 chars).
 
-Method (refreshed 2026-12-07 12:51 WIB, see METHOD.md):
-Finnhub/Binance BTC-USDT spot $47,650.01 at 05:49:49 UTC, Monday
-high $48,000. Monday's dip to $45,868 was bought back through
-Sunday's $47,314 high, but the $48,000 poke sold back under the
-$47,800 resistance zone: the rally is still short-covering
-($274.8M of shorts liquidated Sunday, open interest falling),
-not fresh spot demand. No 4-hour close above $47,800 and price
-holds above Monday's $46,428 open, so the reclaim stands but
-the squeeze stalls. Call: the close holds just above the
-reclaimed Sunday high, at $47,480. Deterministic: fixed text,
-identical bytes every run.
+Method (refreshed 2026-12-07 12:53 WIB, spot re-checked 13:01 WIB;
+see METHOD.md and REFRESH-20261207-1253.md):
+Finnhub/Binance BTC-USDT spot $47,881.87 at 06:01:47 UTC, Monday
+high $48,000. Monday's squeeze pushed through Sunday's $47,314
+high and tagged the $48,000 round number, but the rally is still
+short-covering: $274.8M of shorts liquidated Sunday while open
+interest kept falling, so there is no fresh demand to clear the
+round number. Triggers checked at 13:01 WIB: no 1-hour close
+above $48,200 and no fall below $47,314, so the $47,640 call
+stands — the US session fades $48,000 and closes just under it.
+Deterministic: fixed text, identical bytes every run.
 """
 from pathlib import Path
 
 CALL = (
-    "BTC closes 7 December at $47,480: Monday's dip to $45,868 was "
-    "bought back through Sunday's $47,314 high to a $48,000 poke, "
-    "but that poke sold back under $47,800 resistance on "
-    "short-covering, so the close holds just above Sunday's high."
+    "BTC closes 7 December at $47,640: Monday's squeeze pushed "
+    "through Sunday's $47,314 high and tagged $48,000, but with "
+    "open interest still falling the US session fades the round "
+    "number and closes just under it."
 )
 
 

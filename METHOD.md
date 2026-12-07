@@ -70,3 +70,16 @@ Final text: "BTC closes 7 December at $47,480: Monday's dip to $45,868
 was bought back through Sunday's $47,314 high to a $48,000 poke, but
 that poke sold back under $47,800 resistance on short-covering, so the
 close holds just above Sunday's high."
+
+
+## Final refresh 2026-12-07 12:53 WIB, spot re-check 13:01 WIB (submitted version)
+
+Spot $47,717.98 at 12:55 WIB, re-checked $47,881.87 at 06:01:47 UTC
+(13:01 WIB), Monday high $48,000 (Finnhub/Binance). The intraday push
+through $47,800 retired the $47,180 candidate; the 12:51 $47,480 variant
+was superseded before submission. Final triggers: no 1-hour close above
+$48,200 and no fall below $47,314, so $47,640 stands. Final text:
+"BTC closes 7 December at $47,640: Monday's squeeze pushed through
+Sunday's $47,314 high and tagged $48,000, but with open interest still
+falling the US session fades the round number and closes just under it."
+(208 chars.)
